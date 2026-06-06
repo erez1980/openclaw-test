@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw - AI Agent Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">🦁 OpenClaw</div>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#demo">Live Demo</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="animate-on-scroll fade-in-up">Your Intelligent AI Agent Platform</h1>
+            <p class="subtitle animate-on-scroll fade-in-up delay-200">Powerful automation meets natural intelligence</p>
+            <a href="#features" class="cta-button animate-on-scroll fade-in-up delay-400">Explore Features ↓</a>
+        </div>
+    </section>
+
+    <!-- Capabilities Scroll Section -->
+    <section id="capabilities" class="cap-sections-wrapper">
+        
+        <!-- Capability 1: Web Search & Fetching -->
+        <div class="capability-card reveal-left">
+            <div class="card-icon">🔍</div>
+            <h2>Web Research & Intelligence</h2>
+            <p>Browse the web, fetch URLs, and extract readable content from any source with intelligent parsing.</p>
+        </div>
+
+        <!-- Capability 2: File Operations -->
+        <div class="capability-card reveal-right">
+            <div class="card-icon">📁</div>
+            <h2>File Management & Editing</h2>
+            <p>Create, read, edit, and patch files with precision. Support for text, images (JPG, PNG, GIF), and multi-file operations.</p>
+        </div>
+
+        <!-- Capability 3: Shell Execution -->
+        <div class="capability-card reveal-left">
+            <div class="card-icon">⚡</div>
+            <h2>Shell Command Automation</h2>
+            <p>Execute shell commands directly with background processing, timeout control, and real-time session management.</p>
+        </div>
+
+        <!-- Capability 4: Process Management -->
+        <div class="capability-card reveal-right">
+            <div class="card-icon">🔄</div>
+            <h2>Process Lifecycle Control</h2>
+            <p>List, poll, log, write to stdin, and manage running processes. Perfect for long-running work that needs ongoing control.</p>
+        </div>
+
+        <!-- Capability 5: Image Analysis -->
+        <div class="capability-card reveal-left">
+            <div class="card-icon">🖼️</div>
+            <h2>Multimodal AI Capabilities</h2>
+            <p>Analyze images with configured vision models. Upload photos and get intelligent insights instantly.</p>
+        </div>
+
+        <!-- Capability 6: Session Management -->
+        <div class="capability-card reveal-right">
+            <div class="card-icon">🧩</div>
+            <h2>Persistent Sessions & Sub-Agents</h2>
+            <p>List, monitor, and interact with multiple concurrent sessions. Spawn sub-agents for complex multi-step tasks.</p>
+        </div>
+
+        <!-- Capability 7: Memory System -->
+        <div class="capability-card reveal-left">
+            <div class="card-icon">🧠</div>
+            <h2>Smart Memory & Context Management</h2>
+            <p>Persistent memory across sessions with semantic search. Remember decisions, preferences, and lessons learned.</p>
+        </div>
+
+        <!-- Capability 8: Dynamic Planning -->
+        <div class="capability-card reveal-right">
+            <div class="card-icon">📋</div>
+            <h2 adaptive Goal & Task Management</h2>
+            <p>Create goals, track progress with token budgets, and maintain evolving plans for complex workflows.</p>
+        </div>
+
+    </section>
+
+    <!-- Feature Grid -->
+    <section id="features" class="feature-grid">
+        <h2 class="section-title reveal-bottom">What Makes OpenClaw Different?</h2>
+        
+        <div class="grid-container animate-on-scroll fade-in-up delay-100">
+            <div class="grid-item">
+                <span class="icon-card">🚀</span>
+                <h3>Lightning Fast</h3>
+                <p>Execute commands and processes in milliseconds with optimized backend.</p>
+            </div>
+
+            <div class="grid-item delay-200">
+                <span class="icon-card">💡</span>
+                <h3>Context-Aware</h3>
+                <p>Maintains memory across sessions, learning from every interaction.</p>
+            </div>
+
+            <div class="grid-item delay-300">
+                <span class="icon-card">🔒</span>
+                <h3>Secure by Design</h3>
+                <p>Enterprise-grade security with permission controls and audit logs.</p>
+            </div>
+
+            <div class="grid-item delay-400">
+                <span class="icon-card">⚙️</span>
+                <h3>Fully Automatable</h3>
+                <p>All capabilities exposed as API calls for programmatic control.</p>
+            </div>
+
+            <div class="grid-item delay-500">
+                <span class="icon-card">🌐</span>
+                <h3>Cross-Platform</h3>
+                <p>Works everywhere — web, desktop, mobile with unified API.</p>
+            </div>
+
+            <div class="grid-item delay-600">
+                <span class="icon-card">🎯</span>
+                <h3>Precise Control</h3>
+                <p>Fine-grained parameters for every operation and process lifecycle.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section id="demo" class="demo-section">
+        <h2 class="reveal-bottom">See It in Action</h2>
+        
+        <div class="terminal-container reveal-left">
+            <div class="terminal-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="title">openclaw-demo.sh</span>
+            </div>
+            <pre><code id="terminal-output" class="typing-effect">$ openclaw status --detailed
+
+✅ Agent System: ONLINE
+🎯 Active Goals: 0  
+💾 Memory Sessions: Persistent & Indexed
+⚡ Process Managers: Ready (5/24 concurrent limits)
+🔗 Network: Connected to backend services</code></pre>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2 class="reveal-bottom">Why OpenClaw?</h2>
+        
+        <p class="about-text reveal-right animate-on-scroll fade-in-up delay-100">
+            Built for developers, designed for power users. Whether you're automating workflows, 
+            managing processes, or building intelligent systems — OpenClaw gives you the tools to do it all seamlessly.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>🦁 OpenClaw</h3>
+            <p>Your intelligent agent platform for modern automation.</p>
+            <a href="#" class="back-to-top animate-on-scroll fade-in-up delay-200">↑ Back to Top</a>
+        </div>
+    </footer>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <script src="interactive.js"></script>
+</body>
+</html>
+
